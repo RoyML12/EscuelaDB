@@ -1,0 +1,152 @@
+.contenedorGeneral {
+    background-image: url('../img/unach.jpg');
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: cover;
+    background-color: rgba(0,0,0,0.3); /* capa oscura */
+    background-blend-mode: darken; 
+  }
+  
+  .azular {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  } 
+  
+  .texto1 {
+    font-weight: lighter;
+    cursor: default;
+    top: 100px;
+    font-weight: bold;
+  }
+  
+  .contenedorForm {
+    color: rgb(255, 255, 255);
+    backdrop-filter: blur(16px);
+    padding: 4rem;
+    border: 2px solid white;
+    text-align: center;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0px 0px 68px 5px rgba(255, 255, 255, 0.3);
+  }
+  
+  .bienvenidoAgain {
+    color: #ffffff;
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+  }
+  
+  .azul1 {
+    width: 100%;
+    height: 100%;
+    opacity: 0.25;
+    position: absolute;
+    top: 0;
+  }
+  
+  .adelgazar { 
+    font-weight: lighter; 
+  
+  }
+  
+  .inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  /* Sustituto visual del TextField de MUI */
+  .inputs input {
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    padding: 10px 12px 10px 36px; /* espacio para icono */
+    font-size: 1rem;
+    transition: all ease 0.2s;
+  }
+  
+  .inputs input::placeholder { color: #fff; }
+  
+  .inputs .field {
+    position: relative;
+  }
+  
+  .inputs .icon {
+    font-size: 1.2rem;
+    position: absolute;
+    left: 1px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    opacity: .9;
+    pointer-events: none;
+  }
+  
+  .check { text-align: start; padding-top: 1rem; }
+  
+  .botonIniciarSesion {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+    width: 50%;
+    height: 40px;
+    border-radius: 5px;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    outline: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all ease 0.2s;
+    text-decoration: none;
+  }
+  
+  .botonIniciarSesion:hover {
+    background-color: white;
+    color: #333;
+  }
+  
+  .enlaceLogin {
+    width: 30%;
+    border: 1px solid white;
+    box-sizing: border-box;
+    padding: 10px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 5px;
+    bottom: 1rem;
+    transition: all ease 0.25s;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+  }
+  
+  .enlaceLogin:hover {
+    background: white;
+    width: 40%;
+    color: rgb(135, 135, 138);
+  }
+  
+  .usuario { 
+    color: white; 
+    padding-right: 3px;
+     }
+  
+  h1, h2 { cursor: default; }
+  a { color: white; }
+
+  
+  
